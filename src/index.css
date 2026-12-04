@@ -1,0 +1,143 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-cinzel: 'Cinzel', serif;
+    --font-fraunces: 'Fraunces', serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #08100C;
+    color: #F5EEDF;
+  }
+
+  h1, h2, h3, .font-serif-display {
+    font-family: var(--font-fraunces);
+  }
+
+  .font-cinzel {
+    font-family: var(--font-cinzel);
+  }
+}
+
+/* Custom scrollbar in cinematic gold / deep obsidian forest green */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08100C;
+}
+::-webkit-scrollbar-thumb {
+  background: #1C3326;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E1A95F;
+}
+
+@keyframes goldGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 15px rgba(225, 169, 95, 0.25)) drop-shadow(0 0 35px rgba(45, 79, 60, 0.2));
+  }
+  50% {
+    filter: drop-shadow(0 0 30px rgba(225, 169, 95, 0.5)) drop-shadow(0 0 60px rgba(82, 183, 136, 0.35));
+  }
+}
+
+.gold-pulse {
+  animation: goldGlow 6s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.gentle-float {
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(90deg, #F5EEDF 0%, #E1A95F 50%, #F5EEDF 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 8s linear infinite;
+}
+
+/* Cinematic glass containers with amber metallic borders */
+.cinematic-glass {
+  background: linear-gradient(135deg, rgba(26, 47, 35, 0.88) 0%, rgba(15, 26, 20, 0.96) 100%);
+  border: 1px solid rgba(225, 169, 95, 0.35);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 50px -12px rgba(8, 16, 12, 0.85), 0 0 35px -5px rgba(225, 169, 95, 0.12);
+}
+
+.cinematic-glass-gold {
+  background: linear-gradient(135deg, rgba(35, 58, 45, 0.85) 0%, rgba(18, 30, 24, 0.95) 100%);
+  border: 1px solid rgba(225, 169, 95, 0.45);
+  backdrop-filter: blur(24px);
+  box-shadow: 0 25px 60px -12px rgba(0, 0, 0, 0.9), 0 0 40px -5px rgba(225, 169, 95, 0.18);
+}
+
+.cinematic-card-glow {
+  position: relative;
+}
+
+.cinematic-card-glow::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  background: linear-gradient(135deg, rgba(225, 169, 95, 0.4), transparent 40%, rgba(82, 183, 136, 0.3));
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Topographic Contour Texture */
+.topography-grid {
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(225, 169, 95, 0.05) 0%, transparent 60%),
+    linear-gradient(to right, rgba(74, 93, 78, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(74, 93, 78, 0.1) 1px, transparent 1px);
+  background-size: 100% 100%, 3.5rem 3.5rem, 3.5rem 3.5rem;
+}
+
+/* Lenis Smooth Scroll Configuration */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Volumetric Sunray & Scenery Vignette */
+.scenery-vignette {
+  box-shadow: inset 0 0 120px rgba(8, 16, 12, 0.9);
+}
+
+

@@ -1,0 +1,6 @@
+{
+  "name": "Motivation Mojo",
+  "description": "A cinematic, nature-inspired motivation generator that turns excuses, frustration, and stuck moments into witty comebacks, soulful shayari, speeches, jokes, actionable paths, and unstoppable mojo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
